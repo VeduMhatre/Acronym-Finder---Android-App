@@ -1,0 +1,78 @@
+<!--suppress XmlUnusedNamespaceDeclaration -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#23223C"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textHead"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="80dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Acronym Dictionary"
+        android:textAlignment="center"
+        android:textColor="#19BDF4"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+
+    <Button
+        android:id="@+id/btnGet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:backgroundTint="@color/my_custom_button_color"
+        android:elegantTextHeight="false"
+        android:padding="12dp"
+        android:text="Get the Acronym"
+        android:textSize="20sp"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/editShort"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="ISRO"
+        android:inputType="text"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:textColorHint="#80FFFFFF"
+        android:text=""
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnShow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/my_custom_button_color"
+        android:padding="12dp"
+        android:text="Show the Full Form"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/editFull"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Eg. Indian Space Research Organization"
+        android:inputType="text"
+        android:textColor="@color/white"
+        android:padding="10dp"
+        android:textSize="22sp"
+        android:textColorHint="#80FFFFFF"
+        android:text=""
+        tools:ignore="Autofill,TouchTargetSizeCheck" />
+
+</LinearLayout>
